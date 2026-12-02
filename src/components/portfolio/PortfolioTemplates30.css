@@ -1,0 +1,1077 @@
+/* ============================================================================
+   CAREERCRAFT — 30 GENUINELY DISTINCT PORTFOLIO TEMPLATE STYLES (.pfv-t30)
+   Strictly scoped to Portfolio template rendering; zero global style overrides.
+   ============================================================================ */
+
+.pfv-t30 {
+  width: 100%;
+  min-height: 480px;
+  box-sizing: border-box;
+  line-height: 1.55;
+  position: relative;
+  overflow-x: hidden;
+  --t30-primary: #0f172a;
+  --t30-secondary: #64748b;
+  --t30-page-bg: #ffffff;
+  --t30-card-bg: #ffffff;
+  --t30-text: #0f172a;
+  --t30-muted: #475569;
+  --t30-border: #e2e8f0;
+  --t30-hero-bg: #ffffff;
+  --t30-hero-text: #0f172a;
+  background: var(--t30-page-bg);
+  color: var(--t30-text);
+}
+
+.pfv-t30 *,
+.pfv-t30 *::before,
+.pfv-t30 *::after {
+  box-sizing: border-box;
+}
+
+.pfv-t30 a {
+  color: var(--t30-primary);
+  text-decoration: none;
+}
+
+/* ---------- SHARED BASE PRIMITIVES ---------- */
+.pfv-t30-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 22px 24px 38px;
+}
+
+.pfv-t30.is-thumb .pfv-t30-inner {
+  padding: 14px 16px 20px;
+}
+
+.pfv-t30-avatar-sm {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--t30-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.pfv-t30-avatar-lg {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--t30-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.pfv-t30-avatar-rect {
+  width: 110px;
+  height: 126px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid var(--t30-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.pfv-t30-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.pfv-t30-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid var(--t30-border);
+  background: color-mix(in srgb, var(--t30-primary) 10%, transparent);
+  color: var(--t30-primary);
+}
+
+.pfv-t30-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.pfv-t30-links-row a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pfv-t30-proj-img {
+  width: 100%;
+  max-height: 155px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* ============================================================================
+   1. SIMPLE CATEGORY DESIGNS (10 DISTINCT CLEAN ARCHITECTURES)
+   ============================================================================ */
+
+/* 1.1 Simple White: Hairline top bar, centered classic hero, ruled single col */
+.pfv-t30-id-simple-white .pfv-t30-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--t30-border);
+}
+
+.pfv-t30-id-simple-white .pfv-t30-hero {
+  text-align: center;
+  padding: 36px 12px 28px;
+  border-bottom: 1px solid var(--t30-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pfv-t30-id-simple-white .pfv-t30-hero h1 {
+  margin: 4px 0 0;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.pfv-t30-id-simple-white .pfv-t30-ruled-sec {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--t30-border);
+}
+
+/* 1.2 Minimal Classic: Centered serif masthead, left-aligned prose, numbered projects */
+.pfv-t30-id-minimal-classic .pfv-t30-inner {
+  max-width: 760px;
+}
+
+.pfv-t30-id-minimal-classic .pfv-t30-nav-serif {
+  text-align: center;
+  padding: 10px 0 18px;
+  border-bottom: 2px solid var(--t30-primary);
+}
+
+.pfv-t30-id-minimal-classic .pfv-t30-hero-prose {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--t30-border);
+}
+
+.pfv-t30-id-minimal-classic .pfv-t30-hero-prose h1 {
+  margin: 0 0 6px;
+  font-size: 2.1rem;
+  font-weight: 700;
+}
+
+.pfv-t30-id-minimal-classic .pfv-t30-num-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--t30-border);
+}
+
+.pfv-t30-id-minimal-classic .pfv-t30-roman {
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--t30-secondary);
+}
+
+/* 1.3 Clean Professional: Corporate top bar, 2-col blue summary band, structured rows */
+.pfv-t30-id-clean-professional .pfv-t30-corp-bar {
+  background: var(--t30-primary);
+  color: #ffffff;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pfv-t30-id-clean-professional .pfv-t30-corp-hero {
+  background: var(--t30-hero-bg);
+  color: var(--t30-hero-text);
+  border: 1px solid var(--t30-border);
+  border-radius: 10px;
+  padding: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.pfv-t30-id-clean-professional .pfv-t30-corp-grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+/* 1.4 Basic Developer: Repo tab strip, monospace README + JSON stack + repo cards */
+.pfv-t30-id-basic-developer .pfv-t30-repo-nav {
+  background: var(--t30-card-bg);
+  border-bottom: 1px solid var(--t30-border);
+  padding: 10px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+}
+
+.pfv-t30-id-basic-developer .pfv-t30-cli-hero {
+  border: 1px solid var(--t30-border);
+  border-radius: 8px;
+  background: var(--t30-hero-bg);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pfv-t30-id-basic-developer .pfv-t30-code-box {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid var(--t30-border);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 0.78rem;
+  overflow-x: auto;
+}
+
+.pfv-t30-id-basic-developer .pfv-t30-repo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pfv-t30-id-basic-developer .pfv-t30-repo-card {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+/* 1.5 Elegant Profile: Warm ivory centered oval spotlight portrait + paired frames */
+.pfv-t30-id-elegant-profile .pfv-t30-arch-photo {
+  width: 112px;
+  height: 132px;
+  border-radius: 60px 60px 14px 14px;
+  object-fit: cover;
+  border: 3px solid var(--t30-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+
+.pfv-t30-id-elegant-profile .pfv-t30-spotlight-hero {
+  text-align: center;
+  padding: 28px 18px;
+  background: var(--t30-hero-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.pfv-t30-id-elegant-profile .pfv-t30-rule-accent {
+  width: 56px;
+  height: 3px;
+  background: var(--t30-primary);
+  border-radius: 99px;
+}
+
+/* 1.6 Simple Sidebar: True persistent left anchor rail + right clean flow */
+.pfv-t30-id-simple-sidebar .pfv-t30-sidebar-layout {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  min-height: 480px;
+}
+
+.pfv-t30-id-simple-sidebar .pfv-t30-rail {
+  background: var(--t30-hero-bg);
+  color: var(--t30-hero-text);
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.pfv-t30-id-simple-sidebar .pfv-t30-rail-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.82rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 12px;
+}
+
+.pfv-t30-id-simple-sidebar .pfv-t30-rail-links span {
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+/* 1.7 Classic Resume: Traditional paper sheet CV with year left column */
+.pfv-t30-id-classic-resume .pfv-t30-cv-sheet {
+  max-width: 820px;
+  margin: 18px auto;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  padding: 28px 30px;
+}
+
+.pfv-t30-id-classic-resume .pfv-t30-cv-head {
+  border-bottom: 2px solid var(--t30-primary);
+  padding-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pfv-t30-id-classic-resume .pfv-t30-cv-sec-title {
+  font-size: 0.86rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--t30-primary);
+  border-bottom: 1px solid var(--t30-border);
+  padding-bottom: 4px;
+  margin: 16px 0 10px;
+}
+
+.pfv-t30-id-classic-resume .pfv-t30-cv-row {
+  display: grid;
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+/* 1.8 Minimal Grid: Asymmetric top intro + equal 2-col square bento tiles */
+.pfv-t30-id-minimal-grid .pfv-t30-bento-top {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.pfv-t30-id-minimal-grid .pfv-t30-bento-tile {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.pfv-t30-id-minimal-grid .pfv-t30-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* 1.9 Clean Timeline: Central vertical spine uniting career + education + projects */
+.pfv-t30-id-clean-timeline .pfv-t30-spine-wrap {
+  position: relative;
+  padding-left: 28px;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pfv-t30-id-clean-timeline .pfv-t30-spine-wrap::before {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: var(--t30-primary);
+}
+
+.pfv-t30-id-clean-timeline .pfv-t30-node {
+  position: relative;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.pfv-t30-id-clean-timeline .pfv-t30-node::before {
+  content: '';
+  position: absolute;
+  left: -24px;
+  top: 18px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--t30-primary);
+  border: 2px solid #ffffff;
+}
+
+/* 1.10 Modern Essential: Pill float nav + 50/50 crisp dark/light split-screen hero */
+.pfv-t30-id-modern-essential .pfv-t30-split-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--t30-border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.pfv-t30-id-modern-essential .pfv-t30-split-dark {
+  background: var(--t30-hero-bg);
+  color: var(--t30-hero-text);
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pfv-t30-id-modern-essential .pfv-t30-split-light {
+  background: var(--t30-card-bg);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+/* ============================================================================
+   2. INTERMEDIATE CATEGORY DESIGNS (10 MODERN ASYMMETRIC + MOTION DESIGNS)
+   ============================================================================ */
+
+/* 2.1 Modern Developer: Split 60/40 hero w/ portrait ring + 7/5 work-stack */
+.pfv-t30-id-modern-developer .pfv-t30-hero-6040 {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 20px;
+  align-items: center;
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--t30-hero-bg);
+  border: 1px solid var(--t30-border);
+}
+
+.pfv-t30-id-modern-developer .pfv-t30-glow-ring {
+  padding: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--t30-primary), var(--t30-secondary));
+  display: inline-flex;
+}
+
+.pfv-t30-id-modern-developer .pfv-t30-asym-75 {
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* 2.2 Creative Gradient: Full-bleed gradient banner + overlapping lifted card deck */
+.pfv-t30-id-creative-gradient .pfv-t30-grad-banner {
+  background: var(--t30-hero-bg);
+  color: #ffffff;
+  padding: 24px 24px 54px;
+  border-radius: 0 0 28px 28px;
+}
+
+.pfv-t30-id-creative-gradient .pfv-t30-overlap-card {
+  margin: -34px auto 18px;
+  width: 92%;
+  background: var(--t30-card-bg);
+  border-radius: 16px;
+  padding: 18px 22px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14);
+  border: 1px solid var(--t30-border);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pfv-t30-id-creative-gradient .pfv-t30-ribbon-card {
+  background: var(--t30-card-bg);
+  border-radius: 14px;
+  border: 1px solid var(--t30-border);
+  border-top: 4px solid var(--t30-primary);
+  padding: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pfv-t30-id-creative-gradient .pfv-t30-ribbon-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(99, 102, 241, 0.16);
+}
+
+/* 2.3 Dark Professional: Obsidian asymmetric executive layout + wide project showcase rows */
+.pfv-t30-id-dark-professional .pfv-t30-wide-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  transition: border-color 0.25s ease;
+}
+
+.pfv-t30-id-dark-professional .pfv-t30-wide-row:hover {
+  border-color: var(--t30-primary);
+}
+
+/* 2.4 Tech Portfolio: IDE tabs + terminal hero + telemetry cards */
+.pfv-t30-id-tech-portfolio .pfv-t30-ide-bar {
+  display: flex;
+  gap: 2px;
+  background: #050912;
+  border-bottom: 1px solid var(--t30-border);
+  padding: 0 14px;
+  overflow-x: auto;
+}
+
+.pfv-t30-id-tech-portfolio .pfv-t30-ide-tab {
+  padding: 9px 14px;
+  font-size: 0.74rem;
+  border-top: 2px solid transparent;
+  color: var(--t30-muted);
+  white-space: nowrap;
+}
+
+.pfv-t30-id-tech-portfolio .pfv-t30-ide-tab.active {
+  background: var(--t30-card-bg);
+  color: var(--t30-primary);
+  border-top-color: var(--t30-primary);
+}
+
+.pfv-t30-id-tech-portfolio .pfv-t30-term-win {
+  border: 1px solid var(--t30-border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #060b16;
+}
+
+.pfv-t30-id-tech-portfolio .pfv-t30-term-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #0f172a;
+  border-bottom: 1px solid var(--t30-border);
+}
+
+.pfv-t30-id-tech-portfolio .pfv-t30-term-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+/* 2.5 Split Layout: Fixed 36% colorful profile rail + asymmetric right flow */
+.pfv-t30-id-split-layout .pfv-t30-split38 {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  min-height: 490px;
+}
+
+.pfv-t30-id-split-layout .pfv-t30-split-left {
+  background: var(--t30-hero-bg);
+  color: #ffffff;
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.pfv-t30-id-split-layout .pfv-t30-featured-proj {
+  border: 2px solid var(--t30-primary);
+  background: var(--t30-card-bg);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+/* 2.6 Glassmorphism: Floating glass capsule nav + aurora blobs + frosted cards */
+.pfv-t30-id-glassmorphism .pfv-t30-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(55px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.pfv-t30-id-glassmorphism .pfv-t30-glass-pane {
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 18px;
+  padding: 18px 20px;
+  position: relative;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pfv-t30-id-glassmorphism .pfv-t30-glass-pane:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.42);
+}
+
+/* 2.7 Interactive Cards: Card stack hero w/ metric counters + top-accent hover lift */
+.pfv-t30-id-interactive-cards .pfv-t30-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pfv-t30-id-interactive-cards .pfv-t30-stat-box {
+  background: var(--t30-page-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+.pfv-t30-id-interactive-cards .pfv-t30-int-card {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 14px;
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pfv-t30-id-interactive-cards .pfv-t30-int-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--t30-primary);
+  transform: scaleX(0.3);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.pfv-t30-id-interactive-cards .pfv-t30-int-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(16, 185, 129, 0.14);
+}
+
+.pfv-t30-id-interactive-cards .pfv-t30-int-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* 2.8 Blue Accent: Geometric architectural spread + numbered index column */
+.pfv-t30-id-blue-accent .pfv-t30-geo-hero {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 16px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 20px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.pfv-t30-id-blue-accent .pfv-t30-index-band {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--t30-border);
+}
+
+/* 2.9 Professional Grid: Swiss boxed grid header + asymmetric interlocking hero + span-2 feature */
+.pfv-t30-id-professional-grid .pfv-t30-swiss-nav {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-bottom: 2px solid var(--t30-secondary);
+  background: var(--t30-card-bg);
+}
+
+.pfv-t30-id-professional-grid .pfv-t30-swiss-hero {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pfv-t30-id-professional-grid .pfv-t30-swiss-bento {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.pfv-t30-id-professional-grid .pfv-t30-span2 {
+  grid-column: 1 / -1;
+}
+
+/* 2.10 Animated Portfolio: Kinetic float avatar + horizontal scroll track + staggered fade */
+@keyframes pfv30FloatY {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pfv30FadeSlide {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pfv-t30-id-animated-portfolio .pfv-t30-float-avatar {
+  animation: pfv30FloatY 4s ease-in-out infinite;
+}
+
+.pfv-t30-id-animated-portfolio .pfv-t30-h-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-snap-type: x mandatory;
+}
+
+.pfv-t30-id-animated-portfolio .pfv-t30-h-card {
+  min-width: 255px;
+  flex: 1 0 255px;
+  scroll-snap-align: start;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 16px;
+  padding: 16px;
+  transition: transform 0.25s ease;
+}
+
+.pfv-t30-id-animated-portfolio .pfv-t30-h-card:hover {
+  transform: translateY(-4px) scale(1.01);
+}
+
+/* ============================================================================
+   3. PREMIUM CATEGORY DESIGNS (10 ADVANCED & INTERACTIVE DESIGNS)
+   ============================================================================ */
+
+/* 3.1 Luxury Dark: Cinematic noir oversized display typography + gold hairline widescreen plates */
+.pfv-t30-id-luxury-dark .pfv-t30-noir-hero {
+  background: var(--t30-hero-bg);
+  border-bottom: 1px solid var(--t30-border);
+  padding: 36px 26px;
+  display: grid;
+  grid-template-columns: 1.4fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.pfv-t30-id-luxury-dark .pfv-t30-noir-hero h1 {
+  font-size: clamp(1.85rem, 3.8vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  margin: 6px 0 8px;
+}
+
+.pfv-t30-id-luxury-dark .pfv-t30-noir-plate {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  padding: 18px;
+  border-top: 1px solid var(--t30-border);
+  border-bottom: 1px solid var(--t30-border);
+  background: var(--t30-card-bg);
+  transition: background 0.3s ease;
+}
+
+.pfv-t30-id-luxury-dark .pfv-t30-noir-plate:hover {
+  background: rgba(245, 158, 11, 0.06);
+}
+
+/* 3.2 Executive Portfolio: Broadsheet monograph left credential dossier + right impact briefs */
+.pfv-t30-id-executive-portfolio .pfv-t30-exec-grid {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 14px;
+}
+
+.pfv-t30-id-executive-portfolio .pfv-t30-dossier-card {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+/* 3.3 Neon Developer: Cyber grid + rotating neon ring + chamfered HUD cards */
+@keyframes pfv30SpinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.pfv-t30-id-neon-developer {
+  background-image:
+    linear-gradient(rgba(0, 245, 212, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 212, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.pfv-t30-id-neon-developer .pfv-t30-neon-ring-wrap {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pfv-t30-id-neon-developer .pfv-t30-neon-ring-spin {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px dashed var(--t30-primary);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--t30-primary) 55%, transparent);
+  animation: pfv30SpinSlow 14s linear infinite;
+}
+
+.pfv-t30-id-neon-developer .pfv-t30-hud-card {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+  padding: 16px 18px;
+  box-shadow: inset 0 0 18px color-mix(in srgb, var(--t30-primary) 10%, transparent);
+}
+
+/* 3.4 3D Interactive: Perspective stage + Z-lift layered 3D deck */
+.pfv-t30-id-3d-interactive .pfv-t30-stage {
+  perspective: 1100px;
+}
+
+.pfv-t30-id-3d-interactive .pfv-t30-tilt-hero {
+  background: var(--t30-hero-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease-out;
+  transform-style: preserve-3d;
+}
+
+.pfv-t30-id-3d-interactive .pfv-t30-deck-card {
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 0 color-mix(in srgb, var(--t30-primary) 26%, transparent), 0 16px 32px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pfv-t30-id-3d-interactive .pfv-t30-deck-card:hover {
+  transform: translateY(-6px) rotateX(3deg);
+  box-shadow: 0 14px 0 var(--t30-primary), 0 22px 40px rgba(0, 0, 0, 0.48);
+}
+
+/* 3.5 Creative Studio: Brutalist hard offset shadows + rotated studio stamp + staggered cards */
+.pfv-t30-id-creative-studio .pfv-t30-studio-stamp {
+  display: inline-block;
+  background: var(--t30-primary);
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 900;
+  padding: 4px 12px;
+  transform: rotate(-3deg);
+  letter-spacing: 0.08em;
+}
+
+.pfv-t30-id-creative-studio .pfv-t30-brutal-card {
+  background: var(--t30-card-bg);
+  border: 2px solid var(--t30-primary);
+  box-shadow: 6px 6px 0 var(--t30-primary);
+  padding: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pfv-t30-id-creative-studio .pfv-t30-brutal-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 9px 9px 0 var(--t30-secondary);
+}
+
+/* 3.6 Glass Premium: Crystalline multi-pane layered depth + iridescent rim */
+.pfv-t30-id-glass-premium .pfv-t30-crystal-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+/* 3.7 Elegant Editorial: Magazine cover spread + drop-cap narrative + exhibition plates */
+.pfv-t30-id-elegant-editorial .pfv-t30-masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 2px solid var(--t30-primary);
+  border-bottom: 1px solid var(--t30-border);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.pfv-t30-id-elegant-editorial .pfv-t30-dropcap::first-letter {
+  float: left;
+  font-size: 2.7rem;
+  line-height: 0.85;
+  padding-right: 10px;
+  font-weight: 800;
+  color: var(--t30-secondary);
+}
+
+.pfv-t30-id-elegant-editorial .pfv-t30-editorial-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* 3.8 Advanced Motion: Animated gradient text + shimmer progress bar + horizontal reel + dock */
+@keyframes pfv30GradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.pfv-t30-id-advanced-motion .pfv-t30-kinetic-title {
+  background: linear-gradient(90deg, var(--t30-primary), var(--t30-secondary), #38bdf8, var(--t30-primary));
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: pfv30GradientShift 5s ease infinite;
+  font-size: clamp(1.8rem, 3.6vw, 2.7rem);
+  font-weight: 900;
+  margin: 6px 0;
+}
+
+.pfv-t30-id-advanced-motion .pfv-t30-reel {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.pfv-t30-id-advanced-motion .pfv-t30-reel-card {
+  min-width: 260px;
+  flex: 1 0 260px;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+/* 3.9 Luxury Gradient: Flowing royal aurora medallion hero + jewel cards */
+.pfv-t30-id-luxury-gradient .pfv-t30-aurora-bg {
+  background-size: 200% 200%;
+  animation: pfv30GradientShift 12s ease infinite;
+}
+
+.pfv-t30-id-luxury-gradient .pfv-t30-medallion {
+  background: rgba(15, 7, 32, 0.68);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(251, 113, 133, 0.45);
+  border-radius: 24px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* 3.10 Elite Developer: Command bar + crosshair ticks + interactive spotlight bento */
+.pfv-t30-id-elite-developer .pfv-t30-cmd-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 18px;
+  background: rgba(11, 18, 32, 0.92);
+  border-bottom: 1px solid var(--t30-border);
+  font-size: 0.78rem;
+}
+
+.pfv-t30-id-elite-developer .pfv-t30-crosshair-card {
+  position: relative;
+  background: var(--t30-card-bg);
+  border: 1px solid var(--t30-border);
+  padding: 16px 18px;
+  transition: border-color 0.2s ease;
+}
+
+.pfv-t30-id-elite-developer .pfv-t30-crosshair-card:hover {
+  border-color: var(--t30-primary);
+}
+
+/* ---------- ACCESSIBILITY & RESPONSIVENESS ---------- */
+@media (max-width: 820px) {
+  .pfv-t30-id-simple-sidebar .pfv-t30-sidebar-layout,
+  .pfv-t30-id-split-layout .pfv-t30-split38,
+  .pfv-t30-id-executive-portfolio .pfv-t30-exec-grid,
+  .pfv-t30-id-modern-developer .pfv-t30-hero-6040,
+  .pfv-t30-id-modern-developer .pfv-t30-asym-75,
+  .pfv-t30-id-clean-professional .pfv-t30-corp-hero,
+  .pfv-t30-id-clean-professional .pfv-t30-corp-grid2,
+  .pfv-t30-id-minimal-grid .pfv-t30-bento-top,
+  .pfv-t30-id-minimal-grid .pfv-t30-grid-2,
+  .pfv-t30-id-basic-developer .pfv-t30-repo-grid,
+  .pfv-t30-id-modern-essential .pfv-t30-split-hero,
+  .pfv-t30-id-dark-professional .pfv-t30-wide-row,
+  .pfv-t30-id-blue-accent .pfv-t30-geo-hero,
+  .pfv-t30-id-blue-accent .pfv-t30-index-band,
+  .pfv-t30-id-professional-grid .pfv-t30-swiss-hero,
+  .pfv-t30-id-professional-grid .pfv-t30-swiss-bento,
+  .pfv-t30-id-luxury-dark .pfv-t30-noir-hero,
+  .pfv-t30-id-elegant-editorial .pfv-t30-editorial-cols,
+  .pfv-t30-id-classic-resume .pfv-t30-cv-row,
+  .pfv-t30-id-minimal-classic .pfv-t30-hero-prose {
+    grid-template-columns: 1fr !important;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pfv-t30 *,
+  .pfv-t30 *::before,
+  .pfv-t30 *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
